@@ -1,0 +1,3 @@
+#!/bin/sh
+# Start telnetd for remote root access via WiFi AP
+/usr/sbin/telnetd -l /bin/sh -p 8023

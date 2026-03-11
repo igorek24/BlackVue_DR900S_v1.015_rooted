@@ -1,0 +1,6 @@
+[firmware]
+version = 1.015
+model = 900S2
+language = English
+[config]
+version = 1.071
